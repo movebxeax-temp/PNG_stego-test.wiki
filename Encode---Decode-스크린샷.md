@@ -1,6 +1,6 @@
-1. AES를 적용하지 않은 Encode / Decode
+1. AES를 적용하지 않고 Base64만 적용되었을 때
 
- AES 암호화를 하지않은 Encode 후 
+  Encode 후 
  
    ![](http://cfile236.uf.daum.net/original/230EFB50583D52D429D86B)
 
@@ -9,7 +9,7 @@
    ![](http://cfile230.uf.daum.net/original/262C6D50583D52D51CC8E0)
 
 
-2. AES를 적용했을 때 Encode/ Decode 
+2. Base64가 적용된 상태에서 추가로 AES를 적용했을 때 Encode/ Decode 
 
  AES 암호화를 한 Encode 후
   

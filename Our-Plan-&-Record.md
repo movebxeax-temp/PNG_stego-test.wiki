@@ -53,6 +53,7 @@
 ***
 
 # 2016. 11. 24 
+* AES 적용 결정
 * 코드완성 
   * PNG 소스코드에 Base64, encode, decode 함수추가
   * AES Stringcrypt 라이브러리, 소스코드 및 주석 추가 

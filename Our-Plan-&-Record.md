@@ -12,9 +12,9 @@
   * 우리는 정보보호학과 !!!! 전공과 관련된 주제를 선정하는 것이 좋을 것 같다는 이유
   * Data visualization, Web accessibility, USB Lock 등 다양한 의견이 있었지만 투표 후 결정하였다.
   * ★또다른 행운★이 찾아왔다. 교수님의 수업 주제와 겹치는 내용이였던 것 !! 역시 우리는 행운의 23살 ^^
-  * https://github.com/sup3rv1s0r/PNG_stego-test 의 Open Source를 사용한다. 
+  * [ https://github.com/3gstudent/PNG_stego-test ] 의 Open Source를 사용한다. 
 
-* 다음 시간까지 해올 사항
+* 다음 모임까지 해올 사항
   * 해당 오픈소스에 대한 전반적인 이해
   * New feature proposal 에 대해 생각해오기 
   * 각자 급한 과제나 시험들을 후다닥 처리하고 오기
